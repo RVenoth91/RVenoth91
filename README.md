@@ -56,16 +56,9 @@ venoth@cyber:~$ ./mission --alternance 2027
 >
 > Demain, les agents IA liront vos e-mails, vos factures et vos tickets, puis agiront dans vos outils métier. Si un document piégé peut leur donner un ordre, vos droits deviennent l'arme de l'attaquant. **VENOTH** est la passerelle qui vérifie l'intention humaine, l'origine des données et le rayon d'impact **avant** chaque action.
 
-```mermaid
-flowchart LR
-    H["👤 Humain<br/>intention signée"] --> V{"🛡️ Passerelle<br/>VENOTH"}
-    D["📄 Données non fiables<br/>e-mails · PDF · web"] -->|"provenance + contamination"| V
-    A["🤖 Agent IA<br/>identité séparée"] --> V
-    V -->|"✅ autorisé · jeton éphémère"| T["🧰 Outils métier"]
-    V -->|"⚠️ sensible · confirmation liée aux paramètres"| H
-    V -->|"🛑 bloqué · quarantaine"| Q["☣️ Source piégée isolée"]
-    V --> R["🧾 Reçus signés et chaînés"]
-```
+<div align="center">
+  <img src="assets/architecture-venoth.svg" width="100%" alt="Architecture du Protocole VENOTH : humain, données non fiables et agent IA passent par la passerelle VENOTH, qui autorise, demande confirmation ou bloque en quarantaine, avec reçus signés et chaînés" />
+</div>
 
 <div align="center">
 
