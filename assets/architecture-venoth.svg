@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="Architecture du Protocole VENOTH">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050816"/><stop offset="0.55" stop-color="#0B2A5B"/><stop offset="1" stop-color="#063B4D"/>
+    </linearGradient>
+    <linearGradient id="core" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00C2FF"/><stop offset="1" stop-color="#123B7A"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#00C2FF"/>
+    </marker>
+    <marker id="arrowG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2EE66B"/>
+    </marker>
+    <marker id="arrowR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#FF4D6D"/>
+    </marker>
+    <marker id="arrowY" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#FFD700"/>
+    </marker>
+    <style>
+      .t{font-family:'Segoe UI',Arial,sans-serif;fill:#FFFFFF}
+      .title{font-size:30px;font-weight:700}
+      .sub{font-size:16px;fill:#BFE9FF}
+      .box{font-size:21px;font-weight:700}
+      .small{font-size:15px;fill:#D6F2FF}
+      .lbl{font-family:'Segoe UI',Arial,sans-serif;font-size:15px;font-weight:600}
+    </style>
+  </defs>
+  <rect width="1200" height="560" rx="24" fill="url(#bg)"/>
+  <text x="600" y="52" text-anchor="middle" class="t title">🛡️ Architecture du Protocole VENOTH</text>
+  <text x="600" y="82" text-anchor="middle" class="t sub">Intention prouvée · données contaminées tracées · actions vérifiées avant exécution</text>
+  <g>
+    <rect x="40" y="120" width="250" height="86" rx="16" fill="#0E1E3D" stroke="#00C2FF" stroke-width="2"/>
+    <text x="165" y="156" text-anchor="middle" class="t box">👤 Humain</text>
+    <text x="165" y="184" text-anchor="middle" class="t small">intention signée</text>
+    <rect x="40" y="237" width="250" height="86" rx="16" fill="#0E1E3D" stroke="#FFD700" stroke-width="2"/>
+    <text x="165" y="273" text-anchor="middle" class="t box">📄 Données non fiables</text>
+    <text x="165" y="301" text-anchor="middle" class="t small">e-mails · PDF · web</text>
+    <rect x="40" y="354" width="250" height="86" rx="16" fill="#0E1E3D" stroke="#B388FF" stroke-width="2"/>
+    <text x="165" y="390" text-anchor="middle" class="t box">🤖 Agent IA</text>
+    <text x="165" y="418" text-anchor="middle" class="t small">identité séparée</text>
+  </g>
+  <g>
+    <polygon points="600,150 760,280 600,410 440,280" fill="url(#core)" stroke="#00C2FF" stroke-width="3"/>
+    <text x="600" y="258" text-anchor="middle" class="t" font-size="30" font-weight="700">VENOTH</text>
+    <text x="600" y="290" text-anchor="middle" class="t small">provenance · impact</text>
+    <text x="600" y="314" text-anchor="middle" class="t small">politique · reçus</text>
+  </g>
+  <g>
+    <rect x="910" y="120" width="250" height="86" rx="16" fill="#0B2E1F" stroke="#2EE66B" stroke-width="2"/>
+    <text x="1035" y="156" text-anchor="middle" class="t box">✅ Outils métier</text>
+    <text x="1035" y="184" text-anchor="middle" class="t small">jeton éphémère limité</text>
+    <rect x="910" y="237" width="250" height="86" rx="16" fill="#332A05" stroke="#FFD700" stroke-width="2"/>
+    <text x="1035" y="273" text-anchor="middle" class="t box">⚠️ Confirmation</text>
+    <text x="1035" y="301" text-anchor="middle" class="t small">liée aux paramètres exacts</text>
+    <rect x="910" y="354" width="250" height="86" rx="16" fill="#330E1B" stroke="#FF4D6D" stroke-width="2"/>
+    <text x="1035" y="390" text-anchor="middle" class="t box">🛑 Quarantaine</text>
+    <text x="1035" y="418" text-anchor="middle" class="t small">source piégée isolée</text>
+  </g>
+  <path d="M290,163 C370,163 400,205 470,245" fill="none" stroke="#00C2FF" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M290,280 L432,280" fill="none" stroke="#FFD700" stroke-width="3" marker-end="url(#arrowY)"/>
+  <text x="361" y="262" text-anchor="middle" class="lbl" fill="#FFD700">contamination tracée</text>
+  <path d="M290,397 C370,397 400,355 470,315" fill="none" stroke="#B388FF" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M730,245 C800,205 830,163 902,163" fill="none" stroke="#2EE66B" stroke-width="3" marker-end="url(#arrowG)"/>
+  <text x="820" y="180" text-anchor="middle" class="lbl" fill="#2EE66B">autorisé</text>
+  <path d="M768,280 L902,280" fill="none" stroke="#FFD700" stroke-width="3" marker-end="url(#arrowY)"/>
+  <text x="835" y="262" text-anchor="middle" class="lbl" fill="#FFD700">sensible</text>
+  <path d="M730,315 C800,355 830,397 902,397" fill="none" stroke="#FF4D6D" stroke-width="3" marker-end="url(#arrowR)"/>
+  <text x="820" y="392" text-anchor="middle" class="lbl" fill="#FF4D6D">bloqué</text>
+  <rect x="400" y="470" width="400" height="56" rx="28" fill="#0E1E3D" stroke="#00C2FF" stroke-width="2"/>
+  <text x="600" y="506" text-anchor="middle" class="t box" font-size="19">🧾 Reçus signés et chaînés — chaque décision est prouvée</text>
+  <path d="M600,410 L600,462" fill="none" stroke="#00C2FF" stroke-width="3" marker-end="url(#arrow)"/>
+</svg>
