@@ -108,6 +108,17 @@ venoth@cyber:~$ ./mission --alternance 2027
       <p align="center"><a href="https://github.com/RVenoth91/yara-phishing-rules"><img src="https://img.shields.io/badge/Ouvrir-0B2A5B?style=flat-square&logo=github&logoColor=white" alt="Ouvrir YARA Phishing Rules" /></a></p>
     </td>
   </tr>
+  <tr>
+    <td width="100%" colspan="3" valign="top">
+      <h3 align="center">🤖 OmniPilot Support Agent</h3>
+      <p align="center">Agent opérateur web autonome (Playwright + FastAPI) : il navigue, remplit et clique à votre place — mais <b>jamais d'action irréversible sans confirmation explicite</b> — et transforme chaque parcours en guide GPS étape par étape. 24 tests automatisés.</p>
+      <p align="center">
+        <a href="https://github.com/RVenoth91/omnipilot-support-agent"><img src="https://img.shields.io/badge/Ouvrir_OmniPilot-00C2FF?style=for-the-badge&logo=github&logoColor=white" alt="Ouvrir OmniPilot" /></a>
+        <a href="https://github.com/RVenoth91/omnipilot-support-agent/blob/main/docs/OmniPilot-Guide-Debutant.pdf"><img src="https://img.shields.io/badge/%F0%9F%8C%B1_Guide_d%C3%A9butant_PDF-2EA44F?style=for-the-badge" alt="Guide débutant PDF" /></a>
+        <a href="https://github.com/RVenoth91/omnipilot-support-agent/blob/main/docs/OmniPilot-Mode-d-emploi.pdf"><img src="https://img.shields.io/badge/%F0%9F%93%98_Manuel_complet_PDF-0B2A5B?style=for-the-badge" alt="Manuel complet PDF" /></a>
+      </p>
+    </td>
+  </tr>
 </table>
 
 ---
